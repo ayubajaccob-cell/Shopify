@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Your application next steps</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="contact-page">
+    <header class="contact-intro">
+      <p class="eyebrow">Shopify.dev program</p>
+      <h1>Your application has been submitted</h1>
+      <p>Use the contact links below to connect with your Shopify Partner and Shopify Developer.</p>
+    </header>
+    <p class="form-note" id="contactStatus" role="status" aria-live="polite">Loading agent contact details...</p>
+    <div class="contact-options" id="contactOptions" hidden>
+      <section class="contact-option" aria-labelledby="partnerTitle">
+        <p class="eyebrow">Shopify Partner</p>
+        <h2 id="partnerTitle">Connect with <span id="partnerName"></span></h2>
+        <p>Contact your Shopify Partner about your application and next steps.</p>
+        <a class="whatsapp-button" id="partnerWhatsApp" target="_blank" rel="noopener noreferrer">Chat with your Shopify Partner on WhatsApp</a>
+      </section>
+      <section class="contact-option" aria-labelledby="developerTitle">
+        <p class="eyebrow">Shopify Developer</p>
+        <h2 id="developerTitle">Connect with <span id="developerName"></span></h2>
+        <p>Contact your Shopify Developer for help with your store.</p>
+        <a class="whatsapp-button" id="developerWhatsApp" target="_blank" rel="noopener noreferrer">Chat with your Shopify Developer on WhatsApp</a>
+      </section>
+    </div>
+    <p class="form-note" style="margin-top:24px;text-align:center"><a href="/">Return to the homepage</a></p>
+  </main>
+  <script src="/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="/application-contacts.js"></script>
+</body>
+</html>
